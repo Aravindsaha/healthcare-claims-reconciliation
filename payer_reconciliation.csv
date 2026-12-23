@@ -1,0 +1,6 @@
+payer_name,total_claims,matched_claims,billing_only_claims,payment_only_claims,matched_missing_amounts,comparable_claims,exact_matches,underpaid_claims,overpaid_claims,total_expected_amount,total_paid_amount,total_underpayment_amount,total_overpayment_amount,gross_discrepancy_amount
+Northstar Health,5,3,1,1,0,3,1,1,1,8000,6750,800,150,950
+Meridian Benefits,4,4,0,0,2,2,1,0,1,9200,8400,0,800,800
+Summit Care,4,2,1,1,1,1,1,0,0,3500,1400,0,0,0
+Harbor Mutual,2,0,2,0,0,0,0,0,0,4000,0,0,0,0
+Prairie Shield,2,0,0,2,0,0,0,0,0,0,2500,0,0,0

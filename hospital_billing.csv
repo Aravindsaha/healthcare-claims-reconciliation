@@ -1,0 +1,14 @@
+billing_id,claim_reference,payer_name,expected_amount
+201,CLM001,Northstar Health,1500
+202,CLM002,Northstar Health,3500
+203,CLM003,Northstar Health,1800
+204,CLM004,Northstar Health,1200
+205,CLM005,Meridian Benefits,6000
+206,CLM006,Meridian Benefits,
+207,CLM007,Meridian Benefits,2200
+208,CLM008,Meridian Benefits,1000
+209,CLM009,Summit Care,500
+210,CLM010,Summit Care,
+211,CLM011,Summit Care,3000
+212,CLM012,Harbor Mutual,4000
+213,CLM013,Harbor Mutual,

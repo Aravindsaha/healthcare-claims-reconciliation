@@ -1,0 +1,14 @@
+payment_id,claim_reference,payer_name,paid_amount
+501,CLM001,Northstar Health,1500
+502,CLM002,Northstar Health,2700
+503,CLM003,Northstar Health,1950
+504,CLM014,Northstar Health,600
+505,CLM005,Meridian Benefits,6800
+506,CLM006,Meridian Benefits,600
+507,CLM007,Meridian Benefits,
+508,CLM008,Meridian Benefits,1000
+509,CLM009,Summit Care,500
+510,CLM010,Summit Care,
+511,CLM015,Summit Care,900
+512,CLM016,Prairie Shield,2500
+513,CLM017,Prairie Shield,
